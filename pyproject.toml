@@ -1,0 +1,15 @@
+[project]
+name = "ml-textbook-extractor"
+version = "0.1.0"
+description = "Extract structured content from ML textbooks and answer study questions with RAG"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "docling>=2.113.0",
+    "gitsource>=0.0.5",
+    "markitdown[pdf]>=0.1.6",
+    "minsearch>=0.2.0",
+    "openai>=2.45.0",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+]

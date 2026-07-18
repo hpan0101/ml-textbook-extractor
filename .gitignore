@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# Secrets
+.env
+
+# Local PDF copies (copyrighted — never commit) and extracted data (regenerate locally)
+data/pdfs/*
+data/text/*
+data/docling/*
+data/structured/*
+data/images/
+!data/*/.gitkeep
